@@ -18,3 +18,10 @@ Programming Goals
 1. Master my coding skills
 2. Be able to write cleaner and more organized code
 3. Apply problem-solving skills in real-world situations
+
+====================
+
+Programming Goals
+1. make web apps
+2. make mobile apps
+3. make connections
