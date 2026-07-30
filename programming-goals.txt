@@ -1,0 +1,7 @@
+Programming Goals
+
+1. Master a core stack
+2. Write clean, maintainable code
+3. Ship real-world projects
+
+====================
