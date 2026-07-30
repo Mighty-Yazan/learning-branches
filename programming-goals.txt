@@ -5,3 +5,11 @@ Programming Goals
 3. Ship real-world projects
 
 ====================
+
+
+====================
+Programming Goals:
+1. Full-stack Web Developer.
+2. Master Networking(maybe).
+3. Improve problem-solving skills.
+====================
