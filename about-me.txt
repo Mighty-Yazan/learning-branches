@@ -1,3 +1,10 @@
 Name : Yazan Alastal
 University: Philadelphia University
 Role: Team Leader
+
+
+====================
+Name: Fouad
+University: Philadelphia University
+Role: Team Member
+====================
