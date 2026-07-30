@@ -13,3 +13,8 @@ Programming Goals:
 2. Master Networking(maybe).
 3. Improve problem-solving skills.
 ====================
+
+Programming Goals
+1. Master my coding skills
+2. Be able to write cleaner and more organized code
+3. Apply problem-solving skills in real-world situations
